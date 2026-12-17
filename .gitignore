@@ -1,0 +1,9 @@
+# Kişisel finansal verileri asla repoya ekleme
+data/
+dist/
+*.pdf
+*.PDF
+*.txt
+transactions*.json
+.DS_Store
+__pycache__/
